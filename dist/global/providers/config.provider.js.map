@@ -1,0 +1,1 @@
+{"version":3,"file":"config.provider.js","sourceRoot":"","sources":["../../../src/global/providers/config.provider.ts"],"names":[],"mappings":";;;AAAA,2CAA8C;AAC9C,sCAA+B;AAGlB,QAAA,cAAc,GAAG,qBAAY,CAAC,OAAO,CAAC;IACjD,QAAQ,EAAE,IAAI;IACd,KAAK,EAAE,IAAI;IACX,WAAW,EAAE,CAAC,YAAY,EAAE,MAAM,CAAC;IACnC,IAAI,EAAE,CAAC,gBAAM,CAAC;CACf,CAAC,CAAC"}

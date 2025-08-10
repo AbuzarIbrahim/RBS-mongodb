@@ -1,0 +1,34 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.EventTypes = void 0;
+var EventTypes;
+(function (EventTypes) {
+    EventTypes["INITIALIZE"] = "initialize";
+    EventTypes["USER_CREATED"] = "user_created";
+    EventTypes["USER_UPDATED"] = "user_updated";
+    EventTypes["USER_DELETED"] = "user_deleted";
+    EventTypes["USER_LOGGED_IN"] = "user_logged_in";
+    EventTypes["USER_LOGGED_OUT"] = "user_logged_out";
+    EventTypes["USER_FORGOT_PASSWORD"] = "user_forgot_password";
+    EventTypes["USER_PASSWORD_CHANGED"] = "user_password_changed";
+    EventTypes["USER_PROFILE_UPDATED"] = "user_profile_updated";
+    EventTypes["USER_ROLE_ASSIGNED"] = "user_role_assigned";
+    EventTypes["USER_ROLE_REMOVED"] = "user_role_removed";
+    EventTypes["USER_PERMISSION_GRANTED"] = "user_permission_granted";
+    EventTypes["USER_PERMISSION_REVOKED"] = "user_permission_revoked";
+    EventTypes["USER_ACCOUNT_LOCKED"] = "user_account_locked";
+    EventTypes["USER_ACCOUNT_UNLOCKED"] = "user_account_unlocked";
+    EventTypes["USER_PASSWORD_RESET_REQUESTED"] = "user_password_reset_requested";
+    EventTypes["USER_PASSWORD_RESET_COMPLETED"] = "user_password_reset_completed";
+    EventTypes["USER_EMAIL_VERIFICATION_REQUESTED"] = "user_email_verification_requested";
+    EventTypes["USER_EMAIL_VERIFIED"] = "user_email_verified";
+    EventTypes["USER_SESSION_EXPIRED"] = "user_session_expired";
+    EventTypes["USER_SESSION_RENEWED"] = "user_session_renewed";
+    EventTypes["FORM_CREATED"] = "form_created";
+    EventTypes["FORM_UPDATED"] = "form_updated";
+    EventTypes["SEND_MAIL"] = "send_mail";
+    EventTypes["TUTOR_VERIFICATION"] = "tutor_verification";
+    EventTypes["TUTOR_CREATED"] = "tutor_created";
+    EventTypes["TUTOR_JOINED_COMMUNITY"] = "tutor_joined_community";
+})(EventTypes || (exports.EventTypes = EventTypes = {}));
+//# sourceMappingURL=event.type.js.map

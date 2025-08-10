@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "declaration": true,
+    "removeComments": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "allowSyntheticDefaultImports": true,
+    "target": "ES2023",
+    "sourceMap": true,
+    "outDir": "./dist",
+    "baseUrl": "./",
+    "incremental": true,
+    "skipLibCheck": true,
+    "strictNullChecks": true,
+    "forceConsistentCasingInFileNames": true,
+    "noImplicitAny": false,
+    "strictBindCallApply": false,
+    "noFallthroughCasesInSwitch": false
+  },
+  "include": [
+    "custom.d.ts",
+    "src/common/decorators/*.d.ts",
+    "src/modules/user/dto/*.d.ts",
+    "src/modules/user/dto/*.ts",
+    "src/common/Types/*.d.ts",
+    "src/common/Types/index.d.ts",
+    "src/**/*.ts"
+  ]
+}
